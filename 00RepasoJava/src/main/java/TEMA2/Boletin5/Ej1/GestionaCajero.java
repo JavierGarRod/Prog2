@@ -1,7 +1,6 @@
 package TEMA2.Boletin5.Ej1;
 
 
-
 public class GestionaCajero {
     public static void main(String[] args) { 
         Cuenta cuenta = new Cuenta(1500);
